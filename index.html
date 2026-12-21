@@ -64,18 +64,13 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
 .ski b{font-family:var(--display);font-weight:600;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block}
 .ski small{color:var(--muted);font-size:.78rem}
 .grid.small{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
-.vote{font:inherit;font-size:.88rem;font-weight:600;border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:999px;padding:6px 14px;cursor:pointer;align-self:flex-start}
-.vote:hover{background:var(--accent);color:var(--bg)}
-.card.open{grid-column:1/-1}
-.cmt{border-top:1px solid var(--line);padding-top:10px}
-.cmt p{margin:0 0 8px;color:var(--muted);font-size:.85rem}
 </style>
 </head><body>
 
 <div class="wrap">
   <header style="display:flex;flex-direction:column;gap:12px">
     <h1>Skiunterkünfte Silvester 2027/28</h1>
-    <p class="lead">39 Ferienwohnungen und Häuser in Österreich: 27 am 29.11.2026 für beide Wochen angefragt, 11 weitere am 20.12.2026 nur für 01.01. bis 08.01.2028, dazu ein Zusatzangebot (Almütte Katharina). Gesucht wird nur noch die Woche 01.01. bis 08.01. oder 02.01. bis 09.01.2028. Oben die Unterkünfte mit konkretem Angebot, darunter die noch offenen Anfragen und die Absagen.</p>
+    <p class="lead">39 Ferienwohnungen und Häuser in Österreich: 27 am 29.11.2026 für beide Wochen angefragt, 11 weitere am 20.12.2026 nur für 01.01. bis 08.01.2028, dazu ein Zusatzangebot (Almhütte Katharina). Gesucht wird nur noch die Woche 01.01. bis 08.01. oder 02.01. bis 09.01.2028. Oben die Unterkünfte mit konkretem Angebot, darunter die noch offenen Anfragen und die Absagen.</p>
   </header>
 
   <section class="facts" aria-label="Eckdaten">
@@ -146,7 +141,7 @@ const D=[
 ["Haus Standlgut","Rauris","Apartments Adler (10) und Hirsch (6) oder Gruppenhaus","30","ja","ja","https://www.standlgut.com","angefragt","Nur 01.01.–08.01. angefragt (20.12.). Lift ca. 5 Minuten. Meldet sich diese Woche (21.12.).",[]],
 ["Ferienhof Rainer","Auffach, Wildschönau","ganzes Haus, 280 m², 8 Doppelzimmer","16","ja","ja","https://hotelwildbach.com/ferienhof-rainer","absage","Keine freien Kapazitäten (21.12.).",[]],
 ["Landhaus Tauernblick","Radstadt","ganzes Haus für bis zu 30 Personen, 10 Schlafzimmer; Bettwäsche, Handtücher, Babybett inklusive","30","ja","ja","https://holidayaustria.info/gruppenunterkunft-tauernblick","angebot","Angebot 21.12., Buchungs-Nr. 97962139, zwei Tage reserviert. Anzahlung 50 % binnen zwei Tagen, Kaution 500 €. Skibus ca. 350 m.",[["01.01.–08.01.2028, 7 Nächte","ca. 6.407 €","6.240 € (800 €/Nacht, Reinigung 400, Nebenkosten 300, Heizung 140, minus 200 Rabatt) + Ortstaxe 3,40 € × 7 Erw. × 7 Nächte"]]],
-["Almütte Katharina","Mühlbach 32, 5732 Mühlbach (Pinzgau)","Haus für bis zu 15 Personen; Bettwäsche, Handtücher, Babybett inklusive","15","ja","knapp","https://holidayaustria.info","angebot","Zusatzangebot vom selben Vermieter wie Tauernblick (21.12.), Buchungs-Nr. 97961859, zwei Tage reserviert. Lage zum Skigebiet nicht angegeben. Anzahlung 50 % binnen einer Woche, Kaution 500 €.",[["01.01.–08.01.2028, 7 Nächte","ca. 4.319 €","4.170 € (510 €/Nacht, Reinigung 300, Nebenkosten 300) + Ortstaxe 3,05 € × 7 Erw. × 7 Nächte"]]],
+["Almhütte Katharina","Mühlbach 32, 5732 Mühlbach (Pinzgau)","Haus für bis zu 15 Personen; Bettwäsche, Handtücher, Babybett inklusive","15","ja","knapp","https://holidayaustria.info","angebot","Zusatzangebot vom selben Vermieter wie Tauernblick (21.12.), Buchungs-Nr. 97961859, zwei Tage reserviert. Lage zum Skigebiet nicht angegeben. Anzahlung 50 % binnen einer Woche, Kaution 500 €.",[["01.01.–08.01.2028, 7 Nächte","ca. 4.319 €","4.170 € (510 €/Nacht, Reinigung 300, Nebenkosten 300) + Ortstaxe 3,05 € × 7 Erw. × 7 Nächte"]]],
 ["Bruckerhütte","Schönberg-Lachtal","Selbstversorger-Gruppenbuchung","17","ja","ja","https://www.bruckerhuette.at","angefragt","Nur 01.01.–08.01. angefragt (20.12.). Sessellift 10 bis 15 Gehminuten.",[]],
 ["Ferienhaus Bavaria","Heiligenblut","2 Wohnungen: 12 + 5 Personen","17","ja","knapp","https://www.ferienhaus-heiligenblut.at","angefragt","Nur 01.01.–08.01. angefragt (20.12.). Gartentor direkt an der Piste.",[]],
 ["Ferienhaus Hinterebenhub","Hopfgarten, SkiWelt","ganzes Haus, 5 Schlafzimmer","18 bis 23","ja","knapp","https://www.ferienwohnungen-brixental.at","angefragt","Nur 01.01.–08.01. angefragt (20.12.). Skibus vor dem Haus.",[]],
@@ -160,7 +155,7 @@ const SKI={
 "Ferienbauernhof Elmaugut":["Hochkönig (Maria Alm, Dienten, Mühlbach), Ski amadé","ca. 120 km Pisten, 34 Lifte, ca. 800 bis 2.000 m; Königstour über 6 Gipfel, Kinderland an der Karbachalm","Zubringerlift oberhalb des Hofs zur Karbachalm, Meterangabe fehlt","Entfernung laut Website des Hofs, Eckdaten laut skiinfo.de und Ski amadé"],
 "Gästehaus Auer":["Pitztaler Gletscher & Rifflsee, dazu Hochzeiger","Gletscher ca. 41 km und Rifflsee ca. 26 km Pisten, bis 3.440 m (Broschüre 2022/23); Hochzeiger ca. 40 bis 54 km, 1.450 bis 2.500 m","Gletscher & Rifflsee 10,5 km (ca. 10 Min. Auto), Hochzeiger 19,5 km; kostenloser Skibus hält in Stillebach","Entfernung laut Website des Gästehauses, Eckdaten laut Pitztaler Gletscher und TUI"],
 "Landhaus Tauernblick":["Radstadt-Altenmarkt (Salzburger Sportwelt, Ski amadé), dazu Obertauern","Radstadt-Altenmarkt klein: ca. 17 bis 18 km Pisten, 8 Lifte, Ticket gilt auch in Zauchensee, Flachauwinkl und Snow Space Salzburg; Obertauern ca. 100 km, 1.740 bis 2.526 m","Radstadt ca. 3 km (an anderer Stelle ca. 5 km), Flachau ca. 8 km, Obertauern ca. 15 bis 17 km; Skibus-Haltestelle 350 m, kostenlos","Entfernungen laut Vermieter-Website (widersprüchlich), Eckdaten laut Ski amadé, TUI, Vermieter"],
-"Almütte Katharina":["vmtl. Wildkogel-Arena Neukirchen & Bramberg","ca. 75 km Pisten, 20 Lifte, ca. 856 bis 2.150 m","vom Vermieter nicht angegeben; Mühlbach liegt laut skiresort.info ca. 3,2 km vom Skigebiet, Bezugspunkt unklar","nicht geprüft, beim Vermieter nachfragen; Eckdaten laut SalzburgerLand"]
+"Almhütte Katharina":["vmtl. Wildkogel-Arena Neukirchen & Bramberg","ca. 75 km Pisten, 20 Lifte, ca. 856 bis 2.150 m","vom Vermieter nicht angegeben; Mühlbach liegt laut skiresort.info ca. 3,2 km vom Skigebiet, Bezugspunkt unklar","nicht geprüft, beim Vermieter nachfragen; Eckdaten laut SalzburgerLand"]
 };
 const L={ja:"passt",knapp:"knapp",nein:"zu klein",unklar:"unklar"};
 const S={angebot:"Angebot",angefragt:"Angefragt",absage:"Absage"};
@@ -175,7 +170,6 @@ function card(r){
   ${offers}
   ${(!small&&SKI[r[0]])?`<div class="ski"><div><b>Skigebiet</b>${esc(SKI[r[0]][0])}</div><div>${esc(SKI[r[0]][1])}</div><div><b>Entfernung</b>${esc(SKI[r[0]][2])}</div><small>${esc(SKI[r[0]][3])}</small></div>`:""}
   ${small?"":`<div class="fit"><span class="pill ${r[5]}">Für uns 15: ${L[r[5]]}</span></div>`}
-  ${small?"":`<button type="button" class="vote" data-name="${esc(r[0]).replace(/"/g,"&quot;")}">Abstimmen &amp; kommentieren</button>`}
   ${link(r)}</article>`;
 }
 const nav=[];
@@ -186,24 +180,6 @@ for(const st of ["angebot","angefragt","absage"]){
   nav.push(`<a href="#${st}">${S[st]} · ${rows.length}</a>`);
 }
 document.getElementById("nav").innerHTML=nav.join("");
-/* Abstimmung je Unterkunft: giscus, eine GitHub-Discussion pro Name */
-const G={repo:"dominikprecht/Skifoooan",repoId:"R_kgDOWcKxtw",category:"Announcements",categoryId:"CATEGORY_ID"};
-function openVote(btn){
-  const card=btn.closest(".card"), was=card.classList.contains("open");
-  document.querySelectorAll(".card.open").forEach(c=>{c.classList.remove("open");c.querySelector(".cmt")?.remove();c.querySelector(".vote").textContent="Abstimmen & kommentieren";});
-  if(was) return;
-  card.classList.add("open"); btn.textContent="Zuklappen";
-  const box=document.createElement("div"); box.className="cmt";
-  box.innerHTML='<p>Abstimmen per Reaktion (👍 👎 ❤️ …) und kommentieren. Dafür einmal mit einem GitHub-Konto anmelden.</p>';
-  btn.after(box);
-  const s=document.createElement("script");
-  s.src="https://giscus.app/client.js"; s.async=true; s.crossOrigin="anonymous";
-  const a={repo:G.repo,"repo-id":G.repoId,category:G.category,"category-id":G.categoryId,mapping:"specific",term:btn.dataset.name,strict:"1","reactions-enabled":"1","emit-metadata":"0","input-position":"top",theme:"preferred_color_scheme",lang:"de"};
-  for(const k in a) s.setAttribute("data-"+k,a[k]);
-  box.appendChild(s);
-  card.scrollIntoView({behavior:"smooth",block:"start"});
-}
-document.addEventListener("click",e=>{const b=e.target.closest(".vote"); if(b) openVote(b);});
 </script>
 
 </body></html>

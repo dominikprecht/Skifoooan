@@ -1,0 +1,185 @@
+<!doctype html><html lang="de"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>Skiunterkünfte Silvester 2027/28</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Manrope:wght@400;600&display=swap">
+<style>
+/* Layout: schmale Kopfzeile mit Eckdaten, Filterleiste, dann eine Karte je Unterkunft im Raster */
+:root{
+  --bg:#f3f6f8; --surface:#ffffff; --fg:#17232c; --muted:#5b6b77; --line:#d7e0e6;
+  --accent:#1d6fa3; --ok:#1f7a4d; --ok-bg:#e2f3ea; --warn:#9a6a00; --warn-bg:#fbf0d4;
+  --no:#a33a2c; --no-bg:#f8e3df; --unk:#5b6b77; --unk-bg:#e8edf0;
+  --display:"Archivo",system-ui,sans-serif; --body:"Manrope",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171d; --surface:#17222a; --fg:#e4ecf1; --muted:#97a8b4; --line:#2a3943;
+  --accent:#6cb4e4; --ok:#6fd3a0; --ok-bg:#163327; --warn:#f0c45a; --warn-bg:#382c12;
+  --no:#f08f80; --no-bg:#3a1d19; --unk:#a5b4be; --unk-bg:#24323b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171d; --surface:#17222a; --fg:#e4ecf1; --muted:#97a8b4; --line:#2a3943;
+  --accent:#6cb4e4; --ok:#6fd3a0; --ok-bg:#163327; --warn:#f0c45a; --warn-bg:#382c12;
+  --no:#f08f80; --no-bg:#3a1d19; --unk:#a5b4be; --unk-bg:#24323b; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding-block:32px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:24px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1;margin:0;text-wrap:balance}
+.lead{color:var(--muted);max-width:65ch;margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.fact{border-top:2px solid var(--accent);padding-top:8px}
+.fact b{display:block;font-family:var(--display);font-weight:600;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar span{color:var(--muted);font-size:.85rem;margin-right:4px}
+button{font:inherit;font-size:.88rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:6px 14px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.count{font-size:.85rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card h2{font-family:var(--display);font-weight:600;font-size:1.08rem;margin:0;line-height:1.25}
+.place{color:var(--muted);font-size:.85rem;margin:0}
+.units{margin:0;font-size:.9rem;min-width:0}
+.cap{font-variant-numeric:tabular-nums;font-weight:600}
+.fit{display:flex;gap:8px;flex-wrap:wrap}
+.pill{font-size:.78rem;font-weight:600;border-radius:6px;padding:3px 8px;font-variant-numeric:tabular-nums}
+.ja{color:var(--ok);background:var(--ok-bg)} .knapp{color:var(--warn);background:var(--warn-bg)}
+.nein{color:var(--no);background:var(--no-bg)} .unklar{color:var(--unk);background:var(--unk-bg)}
+.card a{color:var(--accent);font-weight:600;font-size:.9rem;text-decoration:none;margin-top:auto;overflow-wrap:anywhere}
+.card a:hover{text-decoration:underline}
+.nolink{color:var(--muted);font-size:.9rem;margin-top:auto}
+.legend{font-size:.85rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;max-width:80ch}
+
+.sec{display:flex;flex-direction:column;gap:12px}
+.sec h2.sh{font-family:var(--display);font-weight:800;font-size:1.35rem;margin:0;display:flex;gap:10px;align-items:baseline}
+.sec h2.sh .n{font-family:var(--body);font-weight:600;font-size:.9rem;color:var(--muted)}
+.sec .hint{margin:0;color:var(--muted);font-size:.88rem;max-width:75ch}
+.nav{display:flex;flex-wrap:wrap;gap:8px}
+.nav a{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:6px 14px;font-size:.88rem;text-decoration:none}
+.nav a:hover{border-color:var(--accent)}
+.status{margin:0;font-size:.88rem;border-left:3px solid var(--line);padding-left:10px}
+.st-angebot .status{border-color:var(--ok)} .st-angefragt .status{border-color:var(--unk)} .st-absage .status{border-color:var(--no)}
+.offers{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.offers li{display:flex;justify-content:space-between;gap:12px;font-size:.9rem;border-bottom:1px dashed var(--line);padding-bottom:4px}
+.offers li b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.offers li small{display:block;color:var(--muted);font-size:.8rem}
+.st-absage{opacity:.8}
+.ski{margin:0;font-size:.88rem;background:var(--bg);border-radius:8px;padding:8px 10px;display:flex;flex-direction:column;gap:4px}
+.ski b{font-family:var(--display);font-weight:600;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block}
+.ski small{color:var(--muted);font-size:.78rem}
+.grid.small{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+</style>
+</head><body>
+
+<div class="wrap">
+  <header style="display:flex;flex-direction:column;gap:12px">
+    <h1>Skiunterkünfte Silvester 2027/28</h1>
+    <p class="lead">39 Ferienwohnungen und Häuser in Österreich: 27 am 29.11.2026 für beide Wochen angefragt, 11 weitere am 20.12.2026 nur für 01.01. bis 08.01.2028, dazu ein Zusatzangebot (Almütte Katharina). Gesucht wird nur noch die Woche 01.01. bis 08.01. oder 02.01. bis 09.01.2028. Oben die Unterkünfte mit konkretem Angebot, darunter die noch offenen Anfragen und die Absagen.</p>
+  </header>
+
+  <section class="facts" aria-label="Eckdaten">
+    <div class="fact"><b>Zeitraum</b>01.01. bis 08.01.2028</div>
+    <div class="fact"><b>oder</b>02.01. bis 09.01.2028</div>
+    <div class="fact"><b>Gruppe</b>3 Familien und ein Einzelner: 7 Erwachsene, 8 Kinder, davon 3 unter 2 Jahren</div>
+    <div class="fact"><b>Budget</b>ca. 5.000 € für die Woche, ganze Gruppe</div>
+  </section>
+
+  <nav class="nav" aria-label="Abschnitte" id="nav"></nav>
+
+  <section class="sec" id="angebot" aria-labelledby="h-angebot">
+    <h2 class="sh" id="h-angebot">Angebot <span class="n" id="n-angebot"></span></h2>
+    <p class="hint">Preise wie vom Gastgeber genannt. Wo nur Tagespreise kamen, ist die Woche hochgerechnet (Rechenweg in der Karte).</p>
+    <div class="grid" id="g-angebot"></div>
+  </section>
+
+  <section class="sec" id="angefragt" aria-labelledby="h-angefragt">
+    <h2 class="sh" id="h-angefragt">Angefragt <span class="n" id="n-angefragt"></span></h2>
+    <p class="hint">Noch kein konkretes Angebot. Wo der Gastgeber schon geantwortet hat, steht es in der Karte.</p>
+    <div class="grid" id="g-angefragt"></div>
+  </section>
+
+  <section class="sec" id="absage" aria-labelledby="h-absage">
+    <h2 class="sh" id="h-absage">Absage <span class="n" id="n-absage"></span></h2>
+    <p class="hint">Absagen der Gastgeber und Angebote, die wir abgelehnt haben.</p>
+    <div class="grid small" id="g-absage"></div>
+  </section>
+
+  <div class="legend"><span class="pill ja">passt</span><span class="pill knapp">knapp</span><span class="pill unklar">unklar</span> Für uns 15: maximale Personenzahl laut Website, Zimmeraufteilung nicht geprüft.</div>
+
+  <footer>Stand 21.12.2026, 17:55. Skigebiet-Eckdaten aus Tourismus- und Skiportalen, Quellen weichen teils voneinander ab, daher Spannen. Größen von den Websites der Unterkünfte bzw. von Tourismusportalen, Preise und Verfügbarkeit aus den Antworten der Gastgeber, ohne Gewähr. Für Fotos den Link zur Website öffnen.</footer>
+</div>
+
+<script>
+/* [Name, Ort, Einheiten, max. Personen, -, Für uns 15, URL, Status, Statustext, Angebote [[Zeitraum, Preis, Hinweis]]] */
+const D=[
+["Alpenidylle","Kaltenbach, Zillertal","Angeboten: Wohnungen Greti (13) und Herbert (6); 2 Babybetten und 2 Kinderstühle zugesagt","27","ja","ja","https://alpenidylle.at","angebot","Ca. 500 m bzw. 5 Gehminuten zur Hochzillertalbahn. Anreise am 01.01. ist nicht möglich (30.11.).",[["02.01.–08.01.2028, 6 Nächte","ca. 4.979 €","750 €/Nacht + 370 € Endreinigung + Ortstaxe 7 Erw.; nur 6 Nächte, Abreise 08.01."]]],
+["Landhaus Seiringer","Gstan, Finkenberg, Zillertal","Angeboten: Apartments Daniela, Isabella und Am Grillenbichl (Souterrain); 2 Babybetten zugesagt","31","ja","ja","http://www.landhaus-seiringer.at","angebot","Silvester von Stammgästen belegt. Kostenloses Skitaxi vor dem Haus zu den Finkenberger Almbahnen, Skibus nach Mayrhofen ca. 5 Gehminuten. Gerechnet mit Preisen der Saison 2027. Erinnerung vom 03.12.: Zusage über den Link im Angebot.",[["02.01.–09.01.2028, 7 Nächte","6.017,40 €","inkl. Endreinigung und Ortstaxe; Angebot rechnet nur 7 der 8 Kinder"]]],
+["Chaletdorf Fanningberg","Weißpriach, Lungau","Angeboten: 2 Deluxe-Apartments (je 6 Pers., Sauna, Hot Tub) + 1 Doppelzimmer mit Kochnische","77+","ja","ja","https://www.bockblick.at","absage","Von uns abgesagt (01.12.): beide Angebote deutlich über Budget, 9.028,60 € bzw. 12.891 €.",[["02.01.–09.01.2028, 7 Nächte","9.028,60 €","inkl. Endreinigung und Ortstaxe; gerechnet nur für 6 Erwachsene"],["23.12.2027–02.01.2028, 10 Nächte","12.891,00 €","inkl. Endreinigung und Ortstaxe, 7 Erwachsene"]]],
+["Villa Heimatliebe","Ort nicht auf der Website","ganze Villa auf 3 Etagen","10+","ja","unklar","https://villa-heimatliebe.at","absage","Von uns abgesagt (30.11.): Pauschal 9.145 € bzw. 10.600 €, deutlich über Budget.",[["25.12.2027–01.01.2028","10.600 €",""],["01.01.–08.01.2028","9.145 €",""]]],
+["Birkenhof","Zell am Ziller, Zillertal","Angeboten: 2 Appartements A6 (je 65 m², 3 Doppelzimmer) + 1 Appartement A3 (41 m²)","15","ja","ja","https://appartement-zillertal.tirol","absage","Von uns abgesagt (01.12.): 8.295,40 € für 25.12.–01.01., deutlich über Budget.",[["25.12.2027–01.01.2028, 7 Nächte","8.295,40 €","inkl. Endreinigung und Ortstaxe"]]],
+["MiLa Apartments","Saalbach-Hinterglemm","7 Apartments, No. 7 allein für 12 Personen","38","ja","ja","https://mila-apartments.at","angefragt","Preise für 2027/28 liegen noch nicht vor, meldet sich dann.",[]],
+["Dorfbäck","Stumm, Zillertal","12 Einheiten, u. a. Chalet für 13, Hochzillertal und Tirol für je 10","79","ja","ja","https://dorfbaeck.at","angefragt","Buchungsportal für 2027/28 noch nicht geöffnet.",[]],
+["Appartements Hochzillertal","Kaltenbach, Zillertal","4 Wohnungen: Martin 10, Maria 8, Eva 5, Daniel 3","26","ja","ja","https://appartements-hochzillertal.at","absage","Nichts mehr frei, hat andere Vermieter in Kaltenbach genannt.",[]],
+["Ferienwohnungen Jutta","Kaltenbach, Zillertal","Jutta 1: 5 Schlafzimmer, 13 Pers. · Jutta 3: 4 Schlafzimmer, 10 Pers.","23","ja","ja","https://ferienwohnungen-jutta.at","angefragt","",[]],
+["Landhaus Kerschdorfer","Kaltenbach, Zillertal","ganzes Landhaus, 5 bis 6 Schlafzimmer","16","ja","ja","https://appartement-kerschdorfer.at","angefragt","Stammgäste dürfen zuerst verlängern. Wird es frei, kommen Anfang Jänner 2027 zwei Angebote für beide Wochen (05.12.).",[]],
+["Appartement Stephan","Zillertal","Panorama: 4 Schlafzimmer, 10 Pers. · Gartensuite: 3 Schlafzimmer, 8 Pers.","18","ja","ja","https://appartement-stephan.at","angefragt","",[]],
+["hin&weg Aparthotel","Ried, Zillertal","10 Apartments und Zimmer für 1 bis 5 Personen","31","ja","ja","https://apartments-hinundweg.at","angefragt","Verfügbarkeit erst ab Mitte Jänner 2027, meldet sich dann.",[]],
+["Wildauhof","Ort nicht auf der Website","3 Appartements für 5, 6 und 10 Personen","21","ja","ja","https://wildauhof.at","angefragt","",[]],
+["Appartementhaus Zum Schneider","Scheffau, Wilder Kaiser","4 große Wohnungen (je 6) und 2 kleine (je 4)","32","ja","ja","https://zum-schneider.at","angefragt","",[]],
+["Landhaus Leogang","Leogang, Salzburger Land","ganzes Haus bis 18 Gäste, Kleinkindausstattung","18","ja","ja","https://landhaus-leogang.at","absage","Beide Wochen ausgebucht (01.12., Antwort über Hotel Der Löwe).",[]],
+["Haus Alpavera","Vandans, Montafon","Gentiana: 4 Schlafzimmer, 8 Betten · Soldanella: Doppelbett + Schlafcouch","ca. 13","ja","knapp","https://alpavera.at","absage","Silvester seit Jahren an Stammgäste vergeben, nur evtl. die Woche danach. Von uns abgesagt (10.12.).",[]],
+["Obinghof und Mühlbichlhof","Söll, Wilder Kaiser","4 Wohnungen in 2 Häusern, je bis 5 Personen","ca. 20","ja","knapp","https://ferienwohnung-obinghof.at","angefragt","",[]],
+["Jägerhaus","Ort nicht auf der Website","3 bis 4 Ferienwohnungen à 75 m²","?","ja","unklar","https://jaegerhaus.tirol","angefragt","",[]],
+["Fuchs und Gretl","Saalbach","14 Zimmer und Apartments, Größen nicht vollständig angegeben","?","unklar","unklar","https://fuchsundgretl.com","angefragt","Bisher nur Abwesenheitsnotiz.",[]],
+["Appartement Christoph","Ried, Zillertal","eine Wohnung, Größe nicht angegeben","?","unklar","unklar","https://appartement-christoph.com","angefragt","",[]],
+["FeWo Oberanger","Kaltenbach, Zillertal","zwei Häuser, Portale nennen 7 bis 8 Personen","?","unklar","unklar","https://fewo-oberanger.at","angefragt","",[]],
+["Appart Steinberger","Ramsau, Zillertal","eine Einheit, Größe nicht angegeben","?","unklar","unklar","https://appart-steinberger.at","angefragt","",[]],
+["Appartements Franziska","Ort unbekannt","keine Website gefunden","?","unklar","unklar","","angefragt","",[]],
+["Gästehaus Kupfner","Kaltenbach, Zillertal","3 Ferienwohnungen für 5, 7 und 6 Personen","18","ja","ja","https://www.gaestehaus-kupfner.at","absage","Jahreswechsel bereits vorreserviert.",[]],
+["Appartements Höllwarth","Stumm, Zillertal","4 Wohnungen für 4, 4, 4 und 3 Personen + Einzelzimmer","15","ja","knapp","https://www.appartements-hoellwarth.at","absage","Von Stammgästen ausgebucht.",[]],
+["FeWo Schaffenrath","Zillertal","2 Appartements à 90 m² für je 7 Personen","14","ja","knapp","https://schaffenrath.eu","absage","Eine Wohnung fest gebucht, die zweite vorgemerkt.",[]],
+["Gästehaus Schellhorn","Stumm, Zillertal","Privatzimmer, keine Angaben","?","unklar","unklar","https://gaestehaus-schellhorn.at","absage","Ausgebucht.",[]],
+["Ferienbauernhof Elmaugut","Mühlbach am Hochkönig","Angeboten: Bauernhaus Anno 1679, 200 m², 5 Doppelzimmer + Vierbettzimmer, Ausziehcouches; 3 Gitterbetten zugesagt","19","ja","ja","https://www.elmau.at","angebot","Nur für 01.01.–08.01.2028 angefragt (20.12.). Zubringerlift oberhalb des Hofs zur Karbachalm (laut Website, keine Meterangabe). Im Haupthaus 2028 nur noch 2 Wohnungen für 8 Personen frei.",[["01.01.–08.01.2028, 7 Nächte","5.095,60 €","Angebot Nr. 1327; Nebenkosten 25 €/Tag laut Text, ob im Preis enthalten unklar; Bettwäsche/Handtücher optional 15 €/Pers."]]],
+["Ferienhaus Auer","Serfaus, Serfaus-Fiss-Ladis","ganzes Haus, 9 Schlafzimmer","16","ja","ja","https://www.ferienhaus-auer-serfaus.at","angefragt","Nur 01.01.–08.01. angefragt (20.12.). Stammgäste buchen zuerst, Neuvergabe erst am Abreisetag der aktuellen Gäste; meldet sich, falls etwas frei wird.",[]],
+["Gästehaus Auer","St. Leonhard, Pitztal","Selbstversorgerhaus, ca. 200 m²; nur 1 Babybett, 2 selbst mitbringen; Bettwäsche, Handtücher, Klopapier selbst mitbringen","17","ja","ja","https://gaestehaus-auer.at","angebot","01.01.–08.01. nicht durchgehend frei, Alternative 02.01.–09.01.2028 (21.12.). Preise 2028 stehen noch nicht fest, Orientierung an der aktuellen Saison. Kostenloser Skibus ab Stillebach.",[["02.01.–09.01.2028, 7 Nächte","ca. 3.511 €","Preise aktuelle Saison: 450 €/Nacht + 165 € Endreinigung + Ortstaxe 4 € × 7 Erw. × 7 Nächte"]]],
+["Haus Standlgut","Rauris","Apartments Adler (10) und Hirsch (6) oder Gruppenhaus","30","ja","ja","https://www.standlgut.com","angefragt","Nur 01.01.–08.01. angefragt (20.12.). Lift ca. 5 Minuten. Meldet sich diese Woche (21.12.).",[]],
+["Ferienhof Rainer","Auffach, Wildschönau","ganzes Haus, 280 m², 8 Doppelzimmer","16","ja","ja","https://hotelwildbach.com/ferienhof-rainer","absage","Keine freien Kapazitäten (21.12.).",[]],
+["Landhaus Tauernblick","Radstadt","ganzes Haus für bis zu 30 Personen, 10 Schlafzimmer; Bettwäsche, Handtücher, Babybett inklusive","30","ja","ja","https://holidayaustria.info/gruppenunterkunft-tauernblick","angebot","Angebot 21.12., Buchungs-Nr. 97962139, zwei Tage reserviert. Anzahlung 50 % binnen zwei Tagen, Kaution 500 €. Skibus ca. 350 m.",[["01.01.–08.01.2028, 7 Nächte","ca. 6.407 €","6.240 € (800 €/Nacht, Reinigung 400, Nebenkosten 300, Heizung 140, minus 200 Rabatt) + Ortstaxe 3,40 € × 7 Erw. × 7 Nächte"]]],
+["Almütte Katharina","Mühlbach 32, 5732 Mühlbach (Pinzgau)","Haus für bis zu 15 Personen; Bettwäsche, Handtücher, Babybett inklusive","15","ja","knapp","https://holidayaustria.info","angebot","Zusatzangebot vom selben Vermieter wie Tauernblick (21.12.), Buchungs-Nr. 97961859, zwei Tage reserviert. Lage zum Skigebiet nicht angegeben. Anzahlung 50 % binnen einer Woche, Kaution 500 €.",[["01.01.–08.01.2028, 7 Nächte","ca. 4.319 €","4.170 € (510 €/Nacht, Reinigung 300, Nebenkosten 300) + Ortstaxe 3,05 € × 7 Erw. × 7 Nächte"]]],
+["Bruckerhütte","Schönberg-Lachtal","Selbstversorger-Gruppenbuchung","17","ja","ja","https://www.bruckerhuette.at","angefragt","Nur 01.01.–08.01. angefragt (20.12.). Sessellift 10 bis 15 Gehminuten.",[]],
+["Ferienhaus Bavaria","Heiligenblut","2 Wohnungen: 12 + 5 Personen","17","ja","knapp","https://www.ferienhaus-heiligenblut.at","angefragt","Nur 01.01.–08.01. angefragt (20.12.). Gartentor direkt an der Piste.",[]],
+["Ferienhaus Hinterebenhub","Hopfgarten, SkiWelt","ganzes Haus, 5 Schlafzimmer","18 bis 23","ja","knapp","https://www.ferienwohnungen-brixental.at","angefragt","Nur 01.01.–08.01. angefragt (20.12.). Skibus vor dem Haus.",[]],
+["Haus Schönblick","Tannheimer Tal","ganzes Haus, 9 Schlafzimmer","24","ja","ja","https://www.hausschoenblicktannheim.com","angefragt","Nur 01.01.–08.01. angefragt (20.12.). Skibus nicht angegeben.",[]],
+["Selbstversorgerhaus Herisch","Rohrmoos, Schladming-Dachstein","ganzes Haus","23","ja","ja","https://www.herisch.at","absage","Jahresbeginn 2028 ausgebucht (20.12.), wir stehen auf der Warteliste für Stornierungen.",[]]
+];
+/* Skigebiet je Angebot: [Gebiet, Eckdaten, Entfernung, Quelle] */
+const SKI={
+"Alpenidylle":["Hochzillertal-Hochfügen (Ski-optimal), Zillertal","ca. 85 bis 90 km Pisten, rund 40 Lifte, ca. 560 bis 2.378 m; Zillertaler Superskipass gilt im ganzen Tal","ca. 500 m bzw. 5 Gehminuten zur Hochzillertalbahn in Kaltenbach","Entfernung laut Gastgeber, Eckdaten laut Skiportalen (TUI, schneehoehen.de)"],
+"Landhaus Seiringer":["Mayrhofen: Penken, Rastkogel, Eggalm (Ahorn separat), Zillertal","ca. 142 km Pisten, rund 61 Lifte, ca. 630 bis 2.500 m; Hintertuxer Gletscher im selben Tal","kostenloses Skitaxi vor dem Haus zu den Finkenberger Almbahnen (Einstieg Penken), Skibus nach Mayrhofen ca. 5 Gehminuten","Entfernung laut Gastgeber, Eckdaten laut skiresort.info und TUI"],
+"Ferienbauernhof Elmaugut":["Hochkönig (Maria Alm, Dienten, Mühlbach), Ski amadé","ca. 120 km Pisten, 34 Lifte, ca. 800 bis 2.000 m; Königstour über 6 Gipfel, Kinderland an der Karbachalm","Zubringerlift oberhalb des Hofs zur Karbachalm, Meterangabe fehlt","Entfernung laut Website des Hofs, Eckdaten laut skiinfo.de und Ski amadé"],
+"Gästehaus Auer":["Pitztaler Gletscher & Rifflsee, dazu Hochzeiger","Gletscher ca. 41 km und Rifflsee ca. 26 km Pisten, bis 3.440 m (Broschüre 2022/23); Hochzeiger ca. 40 bis 54 km, 1.450 bis 2.500 m","Gletscher & Rifflsee 10,5 km (ca. 10 Min. Auto), Hochzeiger 19,5 km; kostenloser Skibus hält in Stillebach","Entfernung laut Website des Gästehauses, Eckdaten laut Pitztaler Gletscher und TUI"],
+"Landhaus Tauernblick":["Radstadt-Altenmarkt (Salzburger Sportwelt, Ski amadé), dazu Obertauern","Radstadt-Altenmarkt klein: ca. 17 bis 18 km Pisten, 8 Lifte, Ticket gilt auch in Zauchensee, Flachauwinkl und Snow Space Salzburg; Obertauern ca. 100 km, 1.740 bis 2.526 m","Radstadt ca. 3 km (an anderer Stelle ca. 5 km), Flachau ca. 8 km, Obertauern ca. 15 bis 17 km; Skibus-Haltestelle 350 m, kostenlos","Entfernungen laut Vermieter-Website (widersprüchlich), Eckdaten laut Ski amadé, TUI, Vermieter"],
+"Almütte Katharina":["vmtl. Wildkogel-Arena Neukirchen & Bramberg","ca. 75 km Pisten, 20 Lifte, ca. 856 bis 2.150 m","vom Vermieter nicht angegeben; Mühlbach liegt laut skiresort.info ca. 3,2 km vom Skigebiet, Bezugspunkt unklar","nicht geprüft, beim Vermieter nachfragen; Eckdaten laut SalzburgerLand"]
+};
+const L={ja:"passt",knapp:"knapp",nein:"zu klein",unklar:"unklar"};
+const S={angebot:"Angebot",angefragt:"Angefragt",absage:"Absage"};
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function link(r){return r[6]?`<a href="${r[6]}" target="_blank" rel="noopener">${esc(r[6].replace(/^https?:\/\/(www\.)?/,""))} ↗</a>`:`<span class="nolink">keine Website</span>`}
+function card(r){
+  const st=r[7], small=st==="absage";
+  const offers=r[9].length?`<ul class="offers">${r[9].map(o=>`<li><span>${esc(o[0])}${o[2]?`<small>${esc(o[2])}</small>`:""}</span><b>${esc(o[1])}</b></li>`).join("")}</ul>`:"";
+  return `<article class="card st-${st}"><div><h2>${esc(r[0])}</h2><p class="place">${esc(r[1])}</p></div>
+  ${small?"":`<p class="units">${esc(r[2])}<br><span class="cap">max. ${esc(r[3])} Personen</span></p>`}
+  ${r[8]?`<p class="status">${esc(r[8])}</p>`:(st==="angefragt"?`<p class="status">Noch keine Antwort.</p>`:"")}
+  ${offers}
+  ${(!small&&SKI[r[0]])?`<div class="ski"><div><b>Skigebiet</b>${esc(SKI[r[0]][0])}</div><div>${esc(SKI[r[0]][1])}</div><div><b>Entfernung</b>${esc(SKI[r[0]][2])}</div><small>${esc(SKI[r[0]][3])}</small></div>`:""}
+  ${small?"":`<div class="fit"><span class="pill ${r[5]}">Für uns 15: ${L[r[5]]}</span></div>`}
+  ${link(r)}</article>`;
+}
+const nav=[];
+for(const st of ["angebot","angefragt","absage"]){
+  const rows=D.filter(r=>r[7]===st);
+  document.getElementById("g-"+st).innerHTML=rows.map(card).join("");
+  document.getElementById("n-"+st).textContent=rows.length;
+  nav.push(`<a href="#${st}">${S[st]} · ${rows.length}</a>`);
+}
+document.getElementById("nav").innerHTML=nav.join("");
+</script>
+
+</body></html>

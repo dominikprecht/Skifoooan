@@ -64,6 +64,11 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
 .ski b{font-family:var(--display);font-weight:600;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block}
 .ski small{color:var(--muted);font-size:.78rem}
 .grid.small{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.vote{font:inherit;font-size:.88rem;font-weight:600;border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:999px;padding:6px 14px;cursor:pointer;align-self:flex-start}
+.vote:hover{background:var(--accent);color:var(--bg)}
+.card.open{grid-column:1/-1}
+.cmt{border-top:1px solid var(--line);padding-top:10px}
+.cmt p{margin:0 0 8px;color:var(--muted);font-size:.85rem}
 </style>
 </head><body>
 
@@ -170,6 +175,7 @@ function card(r){
   ${offers}
   ${(!small&&SKI[r[0]])?`<div class="ski"><div><b>Skigebiet</b>${esc(SKI[r[0]][0])}</div><div>${esc(SKI[r[0]][1])}</div><div><b>Entfernung</b>${esc(SKI[r[0]][2])}</div><small>${esc(SKI[r[0]][3])}</small></div>`:""}
   ${small?"":`<div class="fit"><span class="pill ${r[5]}">Für uns 15: ${L[r[5]]}</span></div>`}
+  ${small?"":`<button type="button" class="vote" data-name="${esc(r[0]).replace(/"/g,"&quot;")}">Abstimmen &amp; kommentieren</button>`}
   ${link(r)}</article>`;
 }
 const nav=[];
@@ -180,6 +186,24 @@ for(const st of ["angebot","angefragt","absage"]){
   nav.push(`<a href="#${st}">${S[st]} · ${rows.length}</a>`);
 }
 document.getElementById("nav").innerHTML=nav.join("");
+/* Abstimmung je Unterkunft: giscus, eine GitHub-Discussion pro Name */
+const G={repo:"dominikprecht/Skifoooan",repoId:"R_kgDOWcKxtw",category:"Announcements",categoryId:"CATEGORY_ID"};
+function openVote(btn){
+  const card=btn.closest(".card"), was=card.classList.contains("open");
+  document.querySelectorAll(".card.open").forEach(c=>{c.classList.remove("open");c.querySelector(".cmt")?.remove();c.querySelector(".vote").textContent="Abstimmen & kommentieren";});
+  if(was) return;
+  card.classList.add("open"); btn.textContent="Zuklappen";
+  const box=document.createElement("div"); box.className="cmt";
+  box.innerHTML='<p>Abstimmen per Reaktion (👍 👎 ❤️ …) und kommentieren. Dafür einmal mit einem GitHub-Konto anmelden.</p>';
+  btn.after(box);
+  const s=document.createElement("script");
+  s.src="https://giscus.app/client.js"; s.async=true; s.crossOrigin="anonymous";
+  const a={repo:G.repo,"repo-id":G.repoId,category:G.category,"category-id":G.categoryId,mapping:"specific",term:btn.dataset.name,strict:"1","reactions-enabled":"1","emit-metadata":"0","input-position":"top",theme:"preferred_color_scheme",lang:"de"};
+  for(const k in a) s.setAttribute("data-"+k,a[k]);
+  box.appendChild(s);
+  card.scrollIntoView({behavior:"smooth",block:"start"});
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".vote"); if(b) openVote(b);});
 </script>
 
 </body></html>
